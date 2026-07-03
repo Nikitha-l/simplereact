@@ -1,0 +1,1 @@
+import {useState} from 'react';export default function App(){const[c,setC]=useState(0);return <div style={{fontFamily:'Arial',padding:20}}><h1>Simple Vite React App</h1><h2>{c}</h2><button onClick={()=>setC(c+1)}>+</button> <button onClick={()=>setC(c-1)}>-</button> <button onClick={()=>setC(0)}>Reset</button></div>}
